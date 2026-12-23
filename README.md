@@ -1,8 +1,9 @@
 # Epoch Guardians
 
-A cosy merge tower defense. Summon heroes from three ages of history, merge them into legends, and hold the road to the Hourglass Keep against the creatures pouring out of the Rift.
+A cosy merge tower defense. Summon heroes from four ages of history, merge them into legends, and hold the road to the Hourglass Keep against the creatures pouring out of the Rift.
 
 <p>
+<img src="screens/coast.jpg" width="200" alt="Age of Sail heroes on the Coral Coast">
 <img src="screens/battle.jpg" width="200" alt="A board of heroes holding the road">
 <img src="screens/fusion.jpg" width="200" alt="Fusing two level 5 heroes">
 <img src="screens/lucky-draw.jpg" width="200" alt="The lucky draw">
