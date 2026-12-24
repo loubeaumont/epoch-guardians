@@ -3,11 +3,12 @@
 A cosy merge tower defense. Summon heroes from four ages of history, merge them into legends, and hold the road to the Hourglass Keep against the creatures pouring out of the Rift.
 
 <p>
-<img src="screens/coast.jpg" width="200" alt="Age of Sail heroes on the Coral Coast">
-<img src="screens/battle.jpg" width="200" alt="A board of heroes holding the road">
-<img src="screens/fusion.jpg" width="200" alt="Fusing two level 5 heroes">
-<img src="screens/lucky-draw.jpg" width="200" alt="The lucky draw">
-<img src="screens/journey.jpg" width="200" alt="The Journey map of chapters">
+<img src="screens/battle.jpg" width="200" alt="Heroes on the four fields of the Night Market">
+<img src="screens/second-rank.jpg" width="200" alt="A hero is born again in its second rank">
+<img src="screens/seal.jpg" width="200" alt="A chapter's seal is stamped and the next gate opens">
+<img src="screens/call-book.jpg" width="200" alt="The call book: choose who answers the Summon button">
+<img src="screens/mini-game.jpg" width="200" alt="Relay Run, one of five mini-games">
+<img src="screens/lobby.jpg" width="200" alt="The main screen">
 </p>
 
 Plays fully offline. No account and no purchases. Ads appear only if you choose to watch one for a small bonus. At launch the game asks GitHub whether a newer version exists; you can turn this off in Settings.
